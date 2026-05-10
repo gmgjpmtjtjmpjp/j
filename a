@@ -1,0 +1,73 @@
+export default function App() {
+  return (
+    <div className="min-h-screen bg-gradient-to-br from-slate-900 via-slate-800 to-slate-900 flex items-center justify-center p-6">
+      <div className="w-full max-w-sm bg-white rounded-3xl shadow-2xl overflow-hidden border border-slate-200">
+        
+        <div className="bg-blue-600 text-white p-5">
+          <h1 className="text-2xl font-bold">RoboCash</h1>
+          <p className="text-sm opacity-80">
+            架空のゲーム通貨送信サイト
+          </p>
+        </div>
+
+        <div className="p-6 space-y-5">
+
+          <div className="flex items-center justify-between bg-slate-100 rounded-2xl p-4">
+            <div>
+              <p className="text-sm text-slate-500">残高</p>
+              <h2 className="text-3xl font-bold">65,169</h2>
+            </div>
+
+            <div className="w-14 h-14 rounded-full bg-blue-500 flex items-center justify-center text-white text-xl font-bold">
+              R
+            </div>
+          </div>
+
+          <div>
+            <label className="text-sm font-medium text-slate-700">
+              送信先ユーザー
+            </label>
+
+            <input
+              type="text"
+              placeholder="ユーザー名を入力"
+              className="mt-2 w-full rounded-xl border border-slate-300 px-4 py-3 outline-none focus:ring-2 focus:ring-blue-500"
+            />
+          </div>
+
+          <div>
+            <label className="text-sm font-medium text-slate-700">
+              送信額
+            </label>
+
+            <input
+              type="number"
+              placeholder="0"
+              className="mt-2 w-full rounded-xl border border-slate-300 px-4 py-3 text-2xl font-bold outline-none focus:ring-2 focus:ring-blue-500"
+            />
+          </div>
+
+          <div className="grid grid-cols-4 gap-2">
+            {[25, 50, 100, 200].map((amount) => (
+              <button
+                key={amount}
+                className="bg-slate-100 hover:bg-slate-200 transition rounded-xl py-2 font-semibold"
+              >
+                {amount}
+              </button>
+            ))}
+          </div>
+
+          <button className="w-full bg-blue-600 hover:bg-blue-700 transition text-white py-3 rounded-2xl font-bold text-lg shadow-lg">
+            送信する
+          </button>
+
+          <div className="bg-yellow-100 border border-yellow-300 rounded-2xl p-3 text-sm text-yellow-800">
+            ※ このサイトは架空のデモです。
+          </div>
+
+        </div>
+      </div>
+    </div>
+  );
+}
